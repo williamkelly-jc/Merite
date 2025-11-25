@@ -1,0 +1,6 @@
+{
+  "resolutions": {
+    "@nrwl/tao": "19.8.14",
+    "@nrwl/devkit": "19.8.14"
+  }
+}

@@ -1,0 +1,8 @@
+﻿namespace Merite.SaaS;
+
+public static class SaaSDbProperties
+{
+    public const string ConnectionStringName = "MeriteSaaSDb";
+    public static string DbTablePrefix { get; set; } = "SaaS";
+    public static string DbSchema { get; set; } = null;
+}
