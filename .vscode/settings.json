@@ -1,0 +1,5 @@
+{
+    "dataworkspace.excludedProjects": [
+        "DCConn/DCConn.sqlproj"
+    ]
+}

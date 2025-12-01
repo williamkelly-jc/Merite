@@ -36,10 +36,10 @@ public class AdministrationDbContext(DbContextOptions<AdministrationDbContext> o
     {
         base.OnModelCreating(builder);
 
-        builder.ConfigureAdministration();
-        builder.ConfigureAuditLogging();
-        builder.ConfigureFeatureManagement();
-        builder.ConfigurePermissionManagement();
-        builder.ConfigureSettingManagement();
+        // builder.ConfigureAdministration();
+        // builder.ConfigureAuditLogging();
+        // builder.ConfigureFeatureManagement();
+        // builder.ConfigurePermissionManagement();
+        // builder.ConfigureSettingManagement();
     }
 }
